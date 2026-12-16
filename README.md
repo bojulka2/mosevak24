@@ -1,7 +1,7 @@
 # МОСЭВАК 24 — лендинг
 
-**🌐 Сайт: <https://bojulka2-ship-it.github.io/mosevak24/>**
-Исходники: <https://github.com/bojulka2-ship-it/mosevak24>
+**🌐 Сайт: <https://bojulka2.github.io/mosevak24/>**
+Исходники: <https://github.com/bojulka2/mosevak24>
 
 Статический одностраничный сайт службы эвакуации с калькулятором стоимости,
 формой заявки и страницей политики обработки персональных данных.
