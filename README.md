@@ -67,8 +67,8 @@ npx --yes serve -l 8000 .
 
 ## Публикация
 
-Сайт опубликован: **https://bojulka2-ship-it.github.io/mosevak24/**
-Исходники: <https://github.com/bojulka2-ship-it/mosevak24>
+Сайт опубликован: **https://bojulka2.github.io/mosevak24/**
+Исходники: <https://github.com/bojulka2/mosevak24>
 
 Текущая публичная версия работает в **демо-режиме** — заявки не уходят в
 таблицу, а сохраняются в `localStorage` браузера. Это сделано намеренно:
